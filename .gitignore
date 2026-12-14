@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+output/
+*.xlsx
+!tests/fixtures/*.xlsx
+~$*
+.DS_Store
+Thumbs.db

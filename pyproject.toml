@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "excel-batch-consolidator"
+version = "0.1.0"
+description = "Lightweight offline tool to consolidate and normalize heterogeneous Excel/CSV files into one master workbook."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openpyxl>=3.1.0",
+    "xlrd>=2.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+excel-consolidator = "excel_consolidator.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
